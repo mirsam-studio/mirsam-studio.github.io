@@ -167,3 +167,19 @@ body.ar .grp h3{font-weight:700;font-size:clamp(20px,2.2vw,28px)}
  .rows li{flex-direction:column;gap:8px}
 }
 @media (max-width:560px){.pkgs{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero-mark{width:38vw}.btn{padding:14px 24px}}
+
+/* v5 segments */
+.offerbar{background:var(--am);color:var(--night);padding:14px 0;font-size:15px}.offerbar .wrap{display:flex;gap:14px;flex-wrap:wrap;align-items:baseline}.offerbar b{font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12.5px}
+.scs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
+.sc{display:flex;flex-direction:column;gap:10px;border:1px solid var(--line);border-radius:22px;padding:30px 28px;text-decoration:none;color:var(--ink);background:#fff;transition:transform .6s var(--ease),border-color .4s,box-shadow .4s}
+.sc:hover{transform:translateY(-6px);border-color:var(--am);box-shadow:0 18px 40px rgba(13,18,64,.1)}
+.sc i{font:600 13px var(--sans);color:var(--amd);font-style:normal;letter-spacing:.14em}.sc h3{font-size:24px;font-weight:600;margin:0}.sc p{margin:0;color:var(--mute);font-size:16px}
+.sc .cnt{margin-top:auto;padding-top:14px;font:600 13px var(--sans);color:var(--in)}.sc .go{font:700 14px var(--sans);color:var(--in)}
+.subh{font-size:clamp(20px,2.2vw,28px);font-weight:600;margin:48px 0 0}
+.seg .pkgs{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:36px}
+.segsv{padding-top:56px;padding-bottom:72px}.segsv .subh{margin-top:0}
+.pp s{color:#6b7088;margin-inline-end:6px;font-size:14px}.pp b{color:var(--in)}
+.was small{display:block;font-size:12px;color:#aeb4dd;text-decoration:none;margin-top:2px}
+.est{display:inline-block;margin-inline-start:10px;font:600 11px var(--sans);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--amd);border:1px solid currentColor;border-radius:99px;padding:2px 8px;vertical-align:middle}
+.seg .est,.pkg .est{color:var(--am)}body.ar .est{letter-spacing:0;font-family:var(--head)}
+@media(max-width:900px){.scs{grid-template-columns:1fr 1fr}}@media(max-width:600px){.scs{grid-template-columns:1fr}.rows li{flex-direction:column;gap:8px}}
